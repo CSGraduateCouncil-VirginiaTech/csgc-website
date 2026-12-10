@@ -4,30 +4,42 @@ title: Travel Funding
 permalink: /travel_funding/
 ---
 
-## <a name="Departmentalfunding"></a>Departmental funding<a href="#Departmentalfunding"><i class="fa fa-link" aria-hidden="true"></i></a>
+## <a name="Departmentalfunding"></a>Departmental Funding<a href="#Departmentalfunding"><i class="fa fa-link" aria-hidden="true"></i></a>
 
-The department provides limited financial support for Computer Science Ph.D. 
-students to present at conferences. Funding requests are reviewed on a rolling basis, 
-subject to the availability of funds. If you have completed the survey and have not 
-received a response within one week, please contact [Teresa Jording](https://website.cs.vt.edu/people/administration/teresa-jording.html) directly via email.
+The Department of Computer Science provides limited financial support to undergraduate, master's, and Ph.D. students presenting their research at top academic conferences, as identified by the department. Funding requests are reviewed on a rolling basis, subject to the availability of funds, with **priority given to Ph.D. students**.
 
-See below under "Policy" to see if you qualify.
-If so, fill out this [Travel Fund Request Form](https://docs.google.com/forms/d/e/1FAIpQLScGrqnxm2iNl_d5omNoOGsYCo6R-CvDpfy4_Tkr_7U5BaVs7g/viewform). 
+Students who meet the eligibility requirements outlined below may submit a [Travel Fund Request Form](https://docs.google.com/forms/d/e/1FAIpQLScGrqnxm2iNl_d5omNoOGsYCo6R-CvDpfy4_Tkr_7U5BaVs7g/viewform). If you have submitted a request and have not received a response within one week, please contact [Teresa Jording](https://website.cs.vt.edu/people/administration/teresa-jording.html) directly via email.
 
 ### <a name="Policy"></a>Policy<a href="#Policy"><i class="fa fa-link" aria-hidden="true"></i></a>
 
-The department aims to support Computer Science Ph.D. students who have made archival 
-contributions—such as refereed papers or presentations—accepted at conferences, where 
-the student is listed as the presenter. Each student is eligible for funding **once 
-per fiscal year** (July 1–June 30). The first day of travel determines the applicable 
-fiscal year. The expectation is that students attend the conference in its entirety.
+#### <a name="EligibilityandExpectations"></a>Eligibility and Expectations<a href="#EligibilityandExpectations"><i class="fa fa-link" aria-hidden="true"></i></a>
 
-Requests for financial support must be submitted via the [Travel Fund Request Form](https://docs.google.com/forms/d/e/1FAIpQLScGrqnxm2iNl_d5omNoOGsYCo6R-CvDpfy4_Tkr_7U5BaVs7g/viewform) 
-before the departure date of travel. All requests submitted after the departure date will be denied. 
-Presuming the travel request is approved, a travel approval form will be provided along with further instructions.
+To qualify for departmental conference travel support, students must:
 
-You are highly encouraged to seek additional support elsewhere, such as through your advisor, the conference directly, 
-or through one of the other sources listed below.
+- Be enrolled in a Computer Science undergraduate, master's, or Ph.D. degree program.
+- Have an accepted archival contribution, such as a refereed paper or presentation, at a conference included on the department's list of approved top conferences.
+- Be listed as the presenter of the accepted contribution.
+- Attend the conference in its entirety.
+
+#### <a name="FundingLimits"></a>Funding Limits<a href="#FundingLimits"><i class="fa fa-link" aria-hidden="true"></i></a>
+
+Departmental financial support is limited to a maximum of **$1,000 per student per fiscal year**, regardless of conference participation format:
+
+- Virtual attendance
+- Domestic travel (within the United States)
+- International travel
+
+Students may receive funding only once per fiscal year (July 1–June 30). The first day of travel, or the first day of the conference for virtual attendance, determines the applicable fiscal year.
+
+#### <a name="ApplicationProcess"></a>Application Process<a href="#ApplicationProcess"><i class="fa fa-link" aria-hidden="true"></i></a>
+
+Requests for financial support must be submitted through the [Travel Fund Request Form](https://docs.google.com/forms/d/e/1FAIpQLScGrqnxm2iNl_d5omNoOGsYCo6R-CvDpfy4_Tkr_7U5BaVs7g/viewform) before the departure date of travel or the start date of a virtual conference. Requests submitted on or after the applicable date will be denied.
+
+Upon approval, a Travel Approval Form will be provided along with further instructions.
+
+### <a name="AdditionalFundingOpportunities"></a>Additional Funding Opportunities<a href="#AdditionalFundingOpportunities"><i class="fa fa-link" aria-hidden="true"></i></a>
+
+Students are strongly encouraged to seek supplemental financial support through their faculty advisor, the conference directly, or one of the additional funding sources listed below.
 
 
 ## <a name="Othersourcesoftravelfunding"></a>Other sources of travel funding<a href="#Othersourcesoftravelfunding"><i class="fa fa-link" aria-hidden="true"></i></a>
